@@ -1,0 +1,60 @@
+{
+  "originHash" : "e6fd5d9ff08e344b2701ef2bb1875fcaa3705f2b85ad47321e08798609007380",
+  "pins" : [
+    {
+      "identity" : "swiftanvil-anvil-a11y",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/swiftanvil/swiftanvil-anvil-a11y.git",
+      "state" : {
+        "branch" : "main",
+        "revision" : "10395a0b743a64e8e52424e071a61086e695a67d"
+      }
+    },
+    {
+      "identity" : "swiftanvil-anvil-bench",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/swiftanvil/swiftanvil-anvil-bench.git",
+      "state" : {
+        "revision" : "fb7d48a24fd63a21fbb16b87ab1212d081640f64",
+        "version" : "1.0.0"
+      }
+    },
+    {
+      "identity" : "swiftanvil-anvil-devmenu",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/swiftanvil/swiftanvil-anvil-devmenu.git",
+      "state" : {
+        "branch" : "main",
+        "revision" : "6abf60e1c52adbadaae8f7ee0f16b770df97fb7a"
+      }
+    },
+    {
+      "identity" : "swiftanvil-anvil-flags",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/swiftanvil/swiftanvil-anvil-flags.git",
+      "state" : {
+        "revision" : "3244d5e09bc00778fced7a546348516290d6abb0",
+        "version" : "1.0.0"
+      }
+    },
+    {
+      "identity" : "swiftanvil-anvil-network",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/swiftanvil/swiftanvil-anvil-network.git",
+      "state" : {
+        "revision" : "d156b1ef789b64eaf4e84e6cd39c465eb70be45d",
+        "version" : "1.0.0"
+      }
+    },
+    {
+      "identity" : "swiftanvil-anvil-strings",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/swiftanvil/swiftanvil-anvil-strings.git",
+      "state" : {
+        "branch" : "main",
+        "revision" : "0461f6c1d8b7b6296c8868086c7ad6db20f942e7"
+      }
+    }
+  ],
+  "version" : 3
+}
