@@ -36,17 +36,12 @@ let package = Package(
                 .product(name: "AppStrings", package: "swiftanvil-anvil-strings"),
                 .product(name: "BenchmarkKit", package: "swiftanvil-anvil-bench"),
                 .product(name: "AnvilDevMenu", package: "swiftanvil-anvil-devmenu"),
-            ],
-            swiftSettings: [
-                .enableExperimentalFeature("StrictConcurrency"),
             ]
         ),
         .testTarget(
             name: "GoldenPathTests",
-            dependencies: ["GoldenPath"],
-            swiftSettings: [
-                .enableExperimentalFeature("StrictConcurrency"),
-            ]
+            dependencies: ["GoldenPath"]
         ),
-    ]
+    ],
+    swiftLanguageModes: [.v6]
 )
