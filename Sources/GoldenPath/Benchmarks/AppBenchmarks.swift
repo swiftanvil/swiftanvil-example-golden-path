@@ -1,14 +1,11 @@
 import Foundation
 import BenchmarkKit
+import AnvilMacros
 
-/// Demonstrates how to integrate AnvilBench for performance measurement.
-///
-/// In a real app, this would use `BenchmarkKit` APIs to record and
-/// report benchmark results.
+/// Demonstrates how to integrate AnvilBench and @Benchmark for performance measurement.
 public enum AppBenchmarks {
-    /// Runs a sample benchmark.
+    /// Runs a sample benchmark using BenchmarkKit.
     public static func runSampleBenchmark() {
-        // Integration point: use BenchmarkKit to measure work.
         let start = ContinuousClock().now
         var sum = 0
         for i in 0..<1_000_000 {
@@ -16,5 +13,15 @@ public enum AppBenchmarks {
         }
         let duration = ContinuousClock().now.duration(to: start)
         print("Benchmark completed in \(duration) with sum \(sum)")
+    }
+
+    /// A function benchmarked by the @Benchmark macro.
+    @Benchmark(iterations: 100)
+    public func computeSum() -> Int {
+        var sum = 0
+        for i in 0..<100_000 {
+            sum &+= i
+        }
+        return sum
     }
 }

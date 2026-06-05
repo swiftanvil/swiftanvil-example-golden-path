@@ -25,6 +25,8 @@ let package = Package(
         .package(url: "https://github.com/swiftanvil/swiftanvil-anvil-strings.git", branch: "main"),
         .package(url: "https://github.com/swiftanvil/swiftanvil-anvil-bench.git", from: "1.0.0"),
         .package(url: "https://github.com/swiftanvil/swiftanvil-anvil-devmenu.git", branch: "main"),
+        .package(url: "https://github.com/swiftanvil/swiftanvil-anvil-core.git", branch: "main"),
+        .package(url: "https://github.com/swiftanvil/swiftanvil-anvil-macros.git", branch: "main"),
     ],
     targets: [
         .target(
@@ -36,6 +38,8 @@ let package = Package(
                 .product(name: "AppStrings", package: "swiftanvil-anvil-strings"),
                 .product(name: "BenchmarkKit", package: "swiftanvil-anvil-bench"),
                 .product(name: "AnvilDevMenu", package: "swiftanvil-anvil-devmenu"),
+                .product(name: "AnvilCore", package: "swiftanvil-anvil-core"),
+                .product(name: "AnvilMacros", package: "swiftanvil-anvil-macros"),
             ]
         ),
         .testTarget(

@@ -1,6 +1,15 @@
 {
-  "originHash" : "e6fd5d9ff08e344b2701ef2bb1875fcaa3705f2b85ad47321e08798609007380",
+  "originHash" : "6ab740871fd1f70453b03af1f3b82a7d9810915788805e52624c13e94a68931d",
   "pins" : [
+    {
+      "identity" : "swift-syntax",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/apple/swift-syntax.git",
+      "state" : {
+        "revision" : "0687f71944021d616d34d922343dcef086855920",
+        "version" : "600.0.1"
+      }
+    },
     {
       "identity" : "swiftanvil-anvil-a11y",
       "kind" : "remoteSourceControl",
@@ -20,6 +29,15 @@
       }
     },
     {
+      "identity" : "swiftanvil-anvil-core",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/swiftanvil/swiftanvil-anvil-core.git",
+      "state" : {
+        "branch" : "main",
+        "revision" : "5849b96942f7532110c234111750580f9950f26e"
+      }
+    },
+    {
       "identity" : "swiftanvil-anvil-devmenu",
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/swiftanvil/swiftanvil-anvil-devmenu.git",
@@ -35,6 +53,15 @@
       "state" : {
         "revision" : "3244d5e09bc00778fced7a546348516290d6abb0",
         "version" : "1.0.0"
+      }
+    },
+    {
+      "identity" : "swiftanvil-anvil-macros",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/swiftanvil/swiftanvil-anvil-macros.git",
+      "state" : {
+        "branch" : "main",
+        "revision" : "aebd7543fee2e41a944b18349db3c77320f458f2"
       }
     },
     {
