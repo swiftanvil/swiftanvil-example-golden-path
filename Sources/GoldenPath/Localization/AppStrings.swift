@@ -1,5 +1,5 @@
-import Foundation
 import AppStrings
+import Foundation
 
 /// Localized strings used by the Golden Path app.
 ///

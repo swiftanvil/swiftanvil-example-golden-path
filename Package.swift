@@ -10,13 +10,13 @@ let package = Package(
         .macOS(.v15),
         .tvOS(.v18),
         .watchOS(.v11),
-        .visionOS(.v2),
+        .visionOS(.v2)
     ],
     products: [
         .library(
             name: "GoldenPath",
             targets: ["GoldenPath"]
-        ),
+        )
     ],
     dependencies: [
         .package(url: "https://github.com/swiftanvil/swiftanvil-anvil-network.git", from: "1.0.0"),
@@ -26,7 +26,7 @@ let package = Package(
         .package(url: "https://github.com/swiftanvil/swiftanvil-anvil-bench.git", from: "1.0.0"),
         .package(url: "https://github.com/swiftanvil/swiftanvil-anvil-devmenu.git", branch: "main"),
         .package(url: "https://github.com/swiftanvil/swiftanvil-anvil-core.git", branch: "main"),
-        .package(url: "https://github.com/swiftanvil/swiftanvil-anvil-macros.git", branch: "main"),
+        .package(url: "https://github.com/swiftanvil/swiftanvil-anvil-macros.git", branch: "main")
     ],
     targets: [
         .target(
@@ -39,13 +39,13 @@ let package = Package(
                 .product(name: "BenchmarkKit", package: "swiftanvil-anvil-bench"),
                 .product(name: "AnvilDevMenu", package: "swiftanvil-anvil-devmenu"),
                 .product(name: "AnvilCore", package: "swiftanvil-anvil-core"),
-                .product(name: "AnvilMacros", package: "swiftanvil-anvil-macros"),
+                .product(name: "AnvilMacros", package: "swiftanvil-anvil-macros")
             ]
         ),
         .testTarget(
             name: "GoldenPathTests",
             dependencies: ["GoldenPath"]
-        ),
+        )
     ],
     swiftLanguageModes: [.v6]
 )

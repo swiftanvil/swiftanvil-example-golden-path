@@ -4,7 +4,7 @@ import SwiftUI
 public struct ContentView: View {
     @State private var statusMessage: String = "Welcome to Golden Path"
 
-    public init() {}
+    public init() { }
 
     public var body: some View {
         VStack(spacing: 20) {
@@ -31,7 +31,7 @@ public struct ContentView: View {
 }
 
 #if DEBUG
-#Preview {
-    ContentView()
-}
+    #Preview {
+        ContentView()
+    }
 #endif

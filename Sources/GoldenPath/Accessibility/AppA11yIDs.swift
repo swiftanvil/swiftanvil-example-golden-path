@@ -1,5 +1,5 @@
-import Foundation
 import A11yIdentifiers
+import Foundation
 
 /// Accessibility identifiers used throughout the Golden Path app.
 ///

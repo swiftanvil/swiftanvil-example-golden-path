@@ -7,7 +7,7 @@ import Foundation
 public actor APIClient {
     public static let shared = APIClient()
 
-    private init() {}
+    private init() { }
 
     /// Performs a sample network fetch.
     ///

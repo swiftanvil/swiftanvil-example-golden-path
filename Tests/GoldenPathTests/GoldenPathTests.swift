@@ -2,7 +2,6 @@ import Testing
 @testable import GoldenPath
 
 struct GoldenPathTests {
-
     @Test
     func featureFlagsShowBenchmarks() {
         #expect(FeatureFlags.showBenchmarks == true)

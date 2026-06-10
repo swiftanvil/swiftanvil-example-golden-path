@@ -1,6 +1,6 @@
-import Foundation
 import AnvilCore
 import AnvilMacros
+import Foundation
 
 /// Demonstrates AnvilConfiguration for app settings and @AnvilInjectable.
 @AnvilInjectable
@@ -14,7 +14,7 @@ public struct AppConfig: Codable, Sendable {
 public actor AppLogger {
     private let logger = AnvilLogger()
 
-    public init() {}
+    public init() { }
 
     public func logInfo(_ message: String) async {
         await logger.info(message)
